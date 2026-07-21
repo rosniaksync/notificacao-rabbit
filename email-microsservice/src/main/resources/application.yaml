@@ -1,0 +1,33 @@
+spring:
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ms-email
+    username: postgres
+    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  rabbitmq:
+    addresses: amqps://sfwjnszv:hTJfzwHFl1lgs5XuHPFuWaGU_xRt3DQs@fuji.lmq.cloudamqp.com/sfwjnszv
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username:
+    password:
+    properties:
+        mail:
+            smtp:
+                auth: true
+                starttls:
+                    enable: true
+
+broker:
+  queue:
+    email:
+      name: default.email
+
+server:
+  port: 8082

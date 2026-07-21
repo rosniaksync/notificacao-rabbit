@@ -1,0 +1,21 @@
+spring:
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ms-user
+    username: postgres
+    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  rabbitmq:
+    addresses: amqps://sfwjnszv:hTJfzwHFl1lgs5XuHPFuWaGU_xRt3DQs@fuji.lmq.cloudamqp.com/sfwjnszv
+
+broker:
+  queue:
+    email:
+      name: default.email
+
+server:
+  port: 8081
